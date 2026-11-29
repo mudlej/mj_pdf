@@ -5,10 +5,10 @@
 **MJ PDF** is a fast, simple, powerful and totally private PDF reader made by [Mudlej](https://mudlej.com).
 
 [![License: GPLv3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/LICENSE)
-[![Version](https://img.shields.io/badge/Version-3.1.0-2ea44f.svg)](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/change_log.md)
+[![Version](https://img.shields.io/badge/Version-3.2.0-2ea44f.svg)](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/change_log.md)
 [![API](https://img.shields.io/badge/API-23%2B-brightgreen.svg)](https://developer.android.com/about/versions/marshmallow)
-[![Google Play](https://img.shields.io/badge/Google_Play-Available-414141?logo=googleplay\&logoColor=white)](https://play.google.com/store/apps/details?id=com.gitlab.mudlej.MjPdfReader)
-[![F-Droid](https://img.shields.io/f-droid/v/com.gitlab.mudlej.MjPdfReader?logo=f-droid\&label=F-Droid)](https://f-droid.org/packages/com.gitlab.mudlej.MjPdfReader/)
+[![Google Play](https://img.shields.io/badge/Google_Play-Available-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.gitlab.mudlej.MjPdfReader)
+[![F-Droid](https://img.shields.io/f-droid/v/com.gitlab.mudlej.MjPdfReader?logo=f-droid&label=F-Droid)](https://f-droid.org/packages/com.gitlab.mudlej.MjPdfReader/)
 [![IzzyOnDroid](https://img.shields.io/endpoint?url=https://apt.izzysoft.de/fdroid/api/v1/shield/com.gitlab.mudlej.MjPdfReader)](https://apt.izzysoft.de/fdroid/index/apk/com.gitlab.mudlej.MjPdfReader)
 
 </div>
@@ -19,140 +19,156 @@
 
 <br/>
 
-<a href="https://play.google.com/store/apps/details?id=com.gitlab.mudlej.MjPdfReader"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/buttons/google_play.png" height="60" alt="Get it on Google Play"/></a> <a href="https://f-droid.org/packages/com.gitlab.mudlej.MjPdfReader/"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/buttons/fdroid.png" height="60" alt="Get it on F-Droid"/></a> <a href="https://apt.izzysoft.de/fdroid/index/apk/com.gitlab.mudlej.MjPdfReader"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/buttons/izzy.png" height="60" alt="Get it on IzzyOnDroid"/></a> <a href="https://mudlej.com/mj-pdf.apk"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/buttons/direct_apk.png" height="60" alt="Direct APK download"/></a> <a href="https://gitlab.com/mudlej_android/mj_pdf_reader"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/buttons/gitlab.png" height="60" alt="Source code on GitLab"/></a> <a href="https://github.com/mudlej/mj_pdf/"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/buttons/github.png" height="60" alt="GitHub mirror"/></a>
+<a href="https://play.google.com/store/apps/details?id=com.gitlab.mudlej.MjPdfReader"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/buttons/google_play.png" height="60" alt="Get it on Google Play"/></a>
+<a href="https://f-droid.org/packages/com.gitlab.mudlej.MjPdfReader/"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/buttons/fdroid.png" height="60" alt="Get it on F-Droid"/></a>
+<a href="https://apt.izzysoft.de/fdroid/index/apk/com.gitlab.mudlej.MjPdfReader"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/buttons/izzy.png" height="60" alt="Get it on IzzyOnDroid"/></a>
+<a href="https://mudlej.com/mj-pdf.apk"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/buttons/direct_apk.png" height="60" alt="Direct APK download"/></a>
+<a href="https://gitlab.com/mudlej_android/mj_pdf_reader"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/buttons/gitlab.png" height="60" alt="Source code on GitLab"/></a>
+<a href="https://github.com/mudlej/mj_pdf/"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/buttons/github.png" height="60" alt="GitHub mirror"/></a>
 
 </div>
 
 ## Screenshots
-
-|                                                                   Home                                                                  |                                                                  Library                                                                  |                                                                        Highlight & Select                                                                       |
-| :-------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-|    <img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/screenshots/home_recent.webp" alt="Home" width="250"/>   |   <img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/screenshots/home_library.webp" alt="Library" width="250"/>  | <img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/screenshots/selection_highlight.webp" alt="Highlight and select text" width="250"/> |
-|                                                              **Dark Mode**                                                              |                                                              **Reader Menu**                                                              |                                                                         **Share Quotes**                                                                        |
-| <img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/screenshots/reader_dark.webp" alt="Dark mode" width="250"/> | <img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/screenshots/reader_menu.webp" alt="Reader menu" width="250"/> |       <img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/screenshots/quote_share.webp" alt="Share quotes as images" width="250"/>      |
+<img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/screenshots/store_overview.webp" alt="MJ PDF screenshots: the reader in light and dark, Recent, Library, highlights, the reader menu, Text Mode and the dictionary"/>
 
 More screenshots are in the [MJ PDF Gallery](https://mudlej.com/projects/mj-pdf/supplements/gallery/).
 
-## What's new in 3.1
+## Features
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Version 3.1 is a correctness and stability release: a few new reading options, much safer saving and backups, and a long list of fixes.
+**Library**<br/>
+Recent, Library and Folders tabs, with covers and reading statuses. Sort, filter and search every PDF on your device. Your progress follows a file through moves and renames.
 
-* Single Page Mode shows one full page per screen and turns pages like a book, with taps on the screen edges flipping the page.
-* Pick a page fit policy: fit pages by width, by height, or show the whole page.
-* One Reading Mode setting gathers continuous, horizontal, single page, and dual page.
-* Search happens without leaving the document, and results wrap around at both ends.
-* Files shared by other apps ask before a copy is kept, or always keep one, your choice.
-* Saving is far safer: every write is verified, failed saves keep a rescue copy, and saved files no longer grow.
-* Documents are identified more reliably, so two similar files never share reading history.
-* The theme toggle stays visible when the PDF theme follows the system, and lets you pick a theme on the spot.
-* Dozens of fixes across search, gestures, backups, rotation, and right to left reading.
+</td>
+<td width="50%" valign="top">
 
-The full list is in the [changelog](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/change_log.md). Coming from 2.x? See what 3.0 added on the [v3.0 release page](https://mudlej.com/projects/mj-pdf/supplements/v3.0.0-release/).
+**Reader**<br/>
+Continuous, horizontal, single page and dual page modes, right to left included. Dark pages, color themes and true full screen. Auto scroll, Zoom Lock, hidden margins and presenter remotes.
 
-## MJ PDF Features
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-**Library**
+**Highlights and notes**<br/>
+Highlight or underline in any color, saved inside the PDF. Sticky notes anywhere on a page, signatures and forms. Marks made by other apps can be edited too.
 
-* Home screen with three tabs: Recent, Library, and Folders.
-* Continue reading right where you left off, with a detailed reading history.
-* Reading statuses: to-read, reading, on-hold, completed, abandoned.
-* Cover grid or list view, with adjustable grid size and sorting.
-* The Folders tab is a real file manager with breadcrumbs and SD-card support.
-* Search every PDF on your device.
-* Reading progress and statuses survive file moves and renames.
+</td>
+<td valign="top">
 
-**Reader**
+**Search and navigation**<br/>
+Fast search with live results. Table of Contents, links and bookmarks that land on the exact line. Back and forward history, like a browser.
 
-* Fast, simple, and very lightweight.
-* Dark mode for the app and for the PDF itself.
-* True full screen with configurable buttons, reading progress, time, and page info.
-* Rotate, brightness bar, auto-scroll with adjustable speed, zoom lock, screenshots.
-* Dual page mode that pairs pages like an open book.
-* Single Page Mode and a page fit policy: by width, by height, or whole page.
-* Hide PDF margins to make the page fill your screen.
-* Right-to-left reading with automatic detection.
-* Open password-protected PDFs and online PDFs through links.
-* Share and print PDFs. Open multiple instances at the same time.
-* Mouse wheel and mouse button support, volume-key page turning.
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-**Highlights, signatures, and forms**
+**Text Mode**<br/>
+Read any PDF like an e-book, with headings, images and charts. Your font, colors and line length.
 
-* Highlight text and save the highlights into the PDF file.
-* Attach notes to highlights, browse them in My Notes and My Highlights pages.
-* Edit highlights that already exist in the document.
-* Draw a handwritten signature once, reuse it anywhere, saved as sharp vector strokes.
-* Fill PDF forms.
-* Select text inline with copy, share, web-search, translate, and dictionary actions.
-* Share quotes as images, with the book's name and a choice of themes.
+</td>
+<td valign="top">
 
-**Search and navigation**
+**Privacy**<br/>
+Open source, with no ads, no tracking and no data collection. Incognito mode keeps nothing about what you read.
 
-* Very fast and powerful search with live streaming results.
-* Next and previous result navigation from inside the reader.
-* A page for the full Table of Contents, with search.
-* A page for all the links embedded in the PDF.
-* User bookmarks with custom names and chapter context.
-* Browser-like back and forward navigation history.
+</td>
+</tr>
+</table>
 
-**Text Mode**
+## What's new in 3.2
+Version 3.2 brings a new look and many of your requests.
 
-* Read any PDF like an e-book.
-* Text reflow, multiple fonts, themes, and adjustable line length.
+**Tens of user requests granted.**
 
-**Privacy**
+| Area | What's new |
+|---|---|
+| UI | The whole app is redesigned in Material 3 Expressive, with a new icon and color themes. |
+| Text Mode v3 | Headings, code, images, charts and scanned pages, and faster opening. |
+| Markup | Sticky notes anywhere on a page. Underline text, and highlight in any color. |
+| Library | Sort by date, size, pages or progress. Filter for books not started, bookmarked or with notes. |
+| Rendering | Higher resolution for sharper text. The dark theme no longer inverts photos by default. |
+| UX | Shared files can skip the keep a copy question for good. The shortcut bar is now a bottom bar, within thumb reach. |
+| Navigation | Links and Table of Contents entries land on the exact line. |
+| Features | Save a copy, and Add to Home Screen to pin a PDF. |
+| Settings | Choose the web search engine and the translation app. Customize the Reader menu. |
+| Stability | A large test suite, and a long list of stability improvements. |
+| Languages | Japanese and Czech translations. |
 
-* Open source with total privacy.
-* No data collection, no ads, no tracking.
-* Incognito mode that saves nothing about what you read.
-* Shared files can be kept as private copies so they reopen reliably: always, or ask each time.
+The full tour is on the [v3.2 release page](https://mudlej.com/projects/mj-pdf/supplements/v3.2.0-release/), and the full list is in the [changelog](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/change_log.md).
 
 ## Permissions and privacy
-
-Your data stay on your device. MJ PDF has no ads or tracking of any kind.
+Your data stay on your device. MJ PDF has no ads or tracking of any kind. All files access is optional. Without it, you can open files and reopen files picked with the system picker from Recent, but the Library cannot find your PDFs. By default, a file shared by another app asks before a copy is kept when MJ PDF cannot reopen it reliably.
 
 If the app crashes, you can choose to send a technical report to help diagnose it. The report contains a stack trace, app version, crash time, package name, Android version, phone model, logcat, and available memory. It does not include your PDF documents and is **NEVER** sent without your approval.
 
 Permissions:
-
-* **Internet**: open PDFs from links and send crash reports only if you approve
-* **All files access**: discover, open, rename, delete, and manage PDFs across device and removable storage
+- **Internet**: open PDFs from links and send crash reports only if you approve
+- **All files access**: discover, open, rename, delete, and manage PDFs across device and removable storage
+- **Install shortcuts** (Android 7.1 and older only): Add to Home Screen
 
 ## How to build
-
 ```sh
 git clone https://gitlab.com/mudlej_android/mj_pdf_reader.git
 cd mj_pdf_reader
-./gradlew assembleDebug
+./first_time_setup.sh
+just build-debug
 ```
 
-That is enough for the app itself, since prebuilt native libraries are included.
+The native libraries are built locally with `just build-native`. [SETUP.md](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/SETUP.md) covers a fresh Linux setup, every recipe and the PDFium patches.
 
-* To set up a build environment from a fresh Linux install, see [SETUP.md](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/SETUP.md).
-* To rebuild the native libraries (PDFium, FreeType, libpng, and the JNI bridge), use the scripts in [build_dependencies](https://gitlab.com/mudlej_android/mj_pdf_reader/-/tree/main/build_dependencies/). Since 3.0.0, PDFium is built from source and optimized for speed instead of size, which fixed a years-old rendering slowdown.
-* After editing `mainJNILib.cpp`, go to `PdfiumAndroid/src/main/jni` and run `ndk-build`. Every future build will use the generated libs.
+The code is in four modules: `app` (the application), `AndroidPdfViewer` (rendering, gestures, selection and highlights), `PdfiumAndroid` (the PDFium bindings) and `macrobenchmark` (performance benchmarks).
 
-The repository is three modules:
+## Testing
+MJ PDF has **4,182 tests** in all:
+- **1,693 end to end tests** drive the real app on emulators from Android 9 to the newest release, the way a person does: tapping, rotating, killing the process mid-task and checking what survives.
+- **1,979 unit tests** check the logic underneath in seconds.
+- **62 golden screenshots** catch any rendering change, pixel by pixel.
 
-| Module             | Role                                                                     |
-| ------------------ | ------------------------------------------------------------------------ |
-| `app`              | The MJ PDF application                                                   |
-| `AndroidPdfViewer` | MJ PDF's viewer library: rendering, gestures, text selection, highlights |
-| `PdfiumAndroid`    | MJ PDF's bindings to the PDFium engine                                   |
+[TESTING.md](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/TESTING.md) has the full suite, its areas and how to run it.
+
+## Code size
+Lines of code at each layer of MJ PDF, from the app down to the PDF engine, as of November 2026:
+
+| Layer | Language | Code | Tests | Total |
+|---|---|--:|--:|--:|
+| App | Kotlin | 47,591 | 123,784 | 171,375 |
+| Viewer library | Java | 14,265 | 6,531 | 20,796 |
+| PDFium bindings | Java, C++ | 6,050 | 323 | 6,373 |
+| PDFium patches | C++ | 1,699 | 3,960 | 5,659 |
+| Tooling | Python | 22,424 | 8,280 | 30,704 |
+| **Total** | | **92,029** | **142,878** | **234,907** |
+
+Counts are non-blank, non-comment lines in the repository. They leave out upstream PDFium and its public headers, and the PDFium patches count only the lines they add.
 
 ## Contributing
+- **Bugs and requests**: open an issue on [GitHub](https://github.com/mudlej/mj_pdf/issues), the same place the app's Report a Bug or Request a Feature row opens.
+- **Translations**: see [Translations](#translations) below.
 
-* **Bugs and requests**: open an issue on [GitLab](https://gitlab.com/mudlej_android/mj_pdf_reader/-/issues). If you do not have a GitLab account, use the [GitHub mirror](https://github.com/mudlej/mj_pdf/).
-* **Translations**: MJ PDF is available in 15 languages: Arabic, Chinese, Dutch, English, French, German, Hindi, Italian, Persian, Polish, Portuguese (Brazil), Russian, Spanish, Ukrainian and Turkish. To add or improve one, edit `app/src/main/res/values-<lang>/strings.xml` and open a merge request.
+## Translations
+<a href="https://crowdin.com/project/mj_pdf"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/translations/languages.svg" width="640" alt="MJ PDF is available in 18 languages"/></a>
+
+MJ PDF is translated by its community on [Crowdin](https://crowdin.com/project/mj_pdf). You only need a browser, no git or coding.
+
+1. Open the [MJ PDF project](https://crowdin.com/project/mj_pdf) and sign in.
+2. Pick your language and start translating.
+3. Your work ships in the next release.
+
+Missing your language? [Open an issue](https://github.com/mudlej/mj_pdf/issues) and it will be added.
 
 ## Authors and acknowledgment
+- MJ PDF is made by [Mudlej](https://mudlej.com). The full story is on the [official page](https://mudlej.com/projects/mj-pdf).
+- Community translators brought the app to 18 languages.
+- The test suite renders [The Linux Command Line](https://linuxcommand.org/tlcl.php) by William Shotts as a real world PDF fixture.
 
-* MJ PDF is made by [Mudlej](https://mudlej.com). The full story is on the [official page](https://mudlej.com/projects/mj-pdf).
-* MJ PDF v1 and v2 were based on PDF Viewer Plus by Gokul Swaminathan ([@JavaCafe01](https://github.com/JavaCafe01)), who discontinued his app and recommended MJ PDF as its replacement. The app in v3.0.0 since been entirely rewritten.
-* [@barteksc](https://github.com/barteksc) wrote the original viewer and PDFium binding libraries that MJ PDF's PDF stack grew from.
-* Credits to [@Derekelkins](https://github.com/Derekelkins) for adding the ability to remember the last opened page to the original app.
-* Big thanks to [Bnyro](https://gitlab.com/Bnyro) (LibreTube's dev) for helping me with the colors and the migration to M3. (MJ PDF v2.1)
-* Community translators brought the app to 15 languages.
+Historical:
+- MJ PDF v1 and v2 were based on PDF Viewer Plus by Gokul Swaminathan ([@JavaCafe01](https://github.com/JavaCafe01)), who discontinued his app and recommended MJ PDF as its replacement. The app in v3.0.0 since been entirely rewritten.
+- [@barteksc](https://github.com/barteksc) wrote the original viewer and PDFium binding libraries that MJ PDF's PDF stack grew from.
+- Credits to [@Derekelkins](https://github.com/Derekelkins) for adding the ability to remember the last opened page to the original app.
+- Big thanks to [Bnyro](https://gitlab.com/Bnyro) (LibreTube's dev) for helping me with the colors and the migration to M3. (MJ PDF v2.1)
 
 ## License
-
 MJ PDF uses the GPLv3 license. The original app (PDF Viewer Plus) was under the MIT license.
