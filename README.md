@@ -84,11 +84,11 @@ Your data stay on your device. MJ PDF has no ads or tracking of any kind.
 
 Permissions:
 - **Internet**: open PDFs from links and send crash reports only if you approve
-- **All files access** (optional): discover, open, rename, delete, and manage PDFs across device and removable storage
+- **All files access**: discover, open, rename, delete, and manage PDFs
   - Without it, you can still open files, but the Library cannot find your PDFs
 - **Install shortcuts** (Android 7.1 and older only): Add to Home Screen
 
-If the app crashes, you can choose to send a technical report to help diagnose it. The report contains a stack trace, app version, crash time, package name, Android version, phone model, logcat, and available memory. It does not include your PDF documents and is **NEVER** sent without your approval.
+If the app crashes, you can choose to send a technical report to help diagnose it. It is NEVER sent without your approval. The report contains a stack trace, app version, crash time, package name, Android version, phone model, logcat, and available memory.
 
 ## How to build
 ```sh
