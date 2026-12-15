@@ -33,52 +33,6 @@
 
 More screenshots are in the [MJ PDF Gallery](https://mudlej.com/projects/mj-pdf/supplements/gallery/).
 
-## Features
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Library**<br/>
-Recent, Library and Folders tabs, with covers and reading statuses. Sort, filter and search every PDF on your device. Your progress follows a file through moves and renames.
-
-</td>
-<td width="50%" valign="top">
-
-**Reader**<br/>
-Continuous, horizontal, single page and dual page modes, right to left included. Dark pages, color themes and true full screen. Auto scroll, Zoom Lock, hidden margins and presenter remotes.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**Highlights and notes**<br/>
-Highlight or underline in any color, saved inside the PDF. Sticky notes anywhere on a page, signatures and forms. Marks made by other apps can be edited too.
-
-</td>
-<td valign="top">
-
-**Search and navigation**<br/>
-Fast search with live results. Table of Contents, links and bookmarks that land on the exact line. Back and forward history, like a browser.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**Text Mode**<br/>
-Read any PDF like an e-book, with headings, images and charts. Your font, colors and line length.
-
-</td>
-<td valign="top">
-
-**Privacy**<br/>
-Open source, with no ads, no tracking and no data collection. Incognito mode keeps nothing about what you read.
-
-</td>
-</tr>
-</table>
-
 ## Permissions and privacy
 Your data stay on your device. MJ PDF has no ads or tracking of any kind.
 
