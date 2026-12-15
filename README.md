@@ -79,27 +79,6 @@ Open source, with no ads, no tracking and no data collection. Incognito mode kee
 </tr>
 </table>
 
-## What's new in 3.2
-Version 3.2 brings a new look and many of your requests.
-
-**Tens of user requests granted.**
-
-| Area | What's new |
-|---|---|
-| UI | The whole app is redesigned in Material 3 Expressive, with a new icon and color themes. |
-| Text Mode v3 | Headings, code, images, charts and scanned pages, and faster opening. |
-| Markup | Sticky notes anywhere on a page. Underline text, and highlight in any color. |
-| Library | Sort by date, size, pages or progress. Filter for books not started, bookmarked or with notes. |
-| Rendering | Higher resolution for sharper text. The dark theme no longer inverts photos by default. |
-| UX | Shared files can skip the keep a copy question for good. The shortcut bar is now a bottom bar, within thumb reach. |
-| Navigation | Links and Table of Contents entries land on the exact line. |
-| Features | Save a copy, and Add to Home Screen to pin a PDF. |
-| Settings | Choose the web search engine and the translation app. Customize the Reader menu. |
-| Stability | A large test suite, and a long list of stability improvements. |
-| Languages | Japanese, Czech and Korean translations. |
-
-The full tour is on the [v3.2 release page](https://mudlej.com/projects/mj-pdf/supplements/v3.2.0-release/), and the full list is in the [changelog](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/change_log.md).
-
 ## Permissions and privacy
 Your data stay on your device. MJ PDF has no ads or tracking of any kind. All files access is optional. Without it, you can open files and reopen files picked with the system picker from Recent, but the Library cannot find your PDFs. By default, a file shared by another app asks before a copy is kept when MJ PDF cannot reopen it reliably.
 
