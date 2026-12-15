@@ -5,7 +5,7 @@
 **MJ PDF** is a fast, simple, powerful and totally private PDF reader made by [Mudlej](https://mudlej.com).
 
 [![License: GPLv3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/LICENSE)
-[![Version](https://img.shields.io/badge/Version-3.2.0-2ea44f.svg)](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/change_log.md)
+[![Version](https://img.shields.io/badge/Version-3.2.3-2ea44f.svg)](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/change_log.md)
 [![API](https://img.shields.io/badge/API-23%2B-brightgreen.svg)](https://developer.android.com/about/versions/marshmallow)
 [![Google Play](https://img.shields.io/badge/Google_Play-Available-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.gitlab.mudlej.MjPdfReader)
 [![F-Droid](https://img.shields.io/f-droid/v/com.gitlab.mudlej.MjPdfReader?logo=f-droid&label=F-Droid)](https://f-droid.org/packages/com.gitlab.mudlej.MjPdfReader/)
@@ -96,7 +96,7 @@ Version 3.2 brings a new look and many of your requests.
 | Features | Save a copy, and Add to Home Screen to pin a PDF. |
 | Settings | Choose the web search engine and the translation app. Customize the Reader menu. |
 | Stability | A large test suite, and a long list of stability improvements. |
-| Languages | Japanese and Czech translations. |
+| Languages | Japanese, Czech and Korean translations. |
 
 The full tour is on the [v3.2 release page](https://mudlej.com/projects/mj-pdf/supplements/v3.2.0-release/), and the full list is in the [changelog](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/change_log.md).
 
@@ -123,24 +123,24 @@ The native libraries are built locally with `just build-native`. [SETUP.md](http
 The code is in four modules: `app` (the application), `AndroidPdfViewer` (rendering, gestures, selection and highlights), `PdfiumAndroid` (the PDFium bindings) and `macrobenchmark` (performance benchmarks).
 
 ## Testing
-MJ PDF has **4,182 tests** in all:
-- **1,693 end to end tests** drive the real app on emulators from Android 9 to the newest release, the way a person does: tapping, rotating, killing the process mid-task and checking what survives.
-- **1,979 unit tests** check the logic underneath in seconds.
+MJ PDF has **4,457 tests** in all:
+- **1,738 end to end tests** drive the real app on emulators from Android 9 to the newest release, the way a person does: tapping, rotating, killing the process mid-task and checking what survives.
+- **2,134 unit tests** check the logic underneath in seconds.
 - **62 golden screenshots** catch any rendering change, pixel by pixel.
 
 [TESTING.md](https://gitlab.com/mudlej_android/mj_pdf_reader/-/blob/main/TESTING.md) has the full suite, its areas and how to run it.
 
 ## Code size
-Lines of code at each layer of MJ PDF, from the app down to the PDF engine, as of November 2026:
+Lines of code at each layer of MJ PDF, from the app down to the PDF engine, as of December 2026:
 
 | Layer | Language | Code | Tests | Total |
 |---|---|--:|--:|--:|
-| App | Kotlin | 47,591 | 123,784 | 171,375 |
-| Viewer library | Java | 14,265 | 6,531 | 20,796 |
-| PDFium bindings | Java, C++ | 6,050 | 323 | 6,373 |
-| PDFium patches | C++ | 1,699 | 3,960 | 5,659 |
-| Tooling | Python | 22,424 | 8,280 | 30,704 |
-| **Total** | | **92,029** | **142,878** | **234,907** |
+| App | Kotlin | 49,053 | 126,426 | 175,479 |
+| Viewer library | Java | 15,439 | 7,572 | 23,011 |
+| PDFium bindings | Java, C++ | 6,477 | 323 | 6,800 |
+| PDFium patches | C++ | 1,752 | 4,155 | 5,907 |
+| Tooling | Python | 24,754 | 8,804 | 33,558 |
+| **Total** | | **97,475** | **147,280** | **244,755** |
 
 Counts are non-blank, non-comment lines in the repository. They leave out upstream PDFium and its public headers, and the PDFium patches count only the lines they add.
 
@@ -149,7 +149,7 @@ Counts are non-blank, non-comment lines in the repository. They leave out upstre
 - **Translations**: see [Translations](#translations) below.
 
 ## Translations
-<a href="https://crowdin.com/project/mj_pdf"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/translations/languages.svg" width="640" alt="MJ PDF is available in 18 languages"/></a>
+<a href="https://crowdin.com/project/mj_pdf"><img src="https://gitlab.com/mudlej_android/mj_pdf_reader/-/raw/main/assets/translations/languages.svg" width="640" alt="MJ PDF is available in 19 languages"/></a>
 
 MJ PDF is translated by its community on [Crowdin](https://crowdin.com/project/mj_pdf). You only need a browser, no git or coding.
 
@@ -161,7 +161,7 @@ Missing your language? [Open an issue](https://github.com/mudlej/mj_pdf/issues) 
 
 ## Authors and acknowledgment
 - MJ PDF is made by [Mudlej](https://mudlej.com). The full story is on the [official page](https://mudlej.com/projects/mj-pdf).
-- Community translators brought the app to 18 languages.
+- Community translators brought the app to 19 languages.
 - The test suite renders [The Linux Command Line](https://linuxcommand.org/tlcl.php) by William Shotts as a real world PDF fixture.
 
 Historical:
