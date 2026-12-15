@@ -80,14 +80,15 @@ Open source, with no ads, no tracking and no data collection. Incognito mode kee
 </table>
 
 ## Permissions and privacy
-Your data stay on your device. MJ PDF has no ads or tracking of any kind. All files access is optional. Without it, you can open files and reopen files picked with the system picker from Recent, but the Library cannot find your PDFs. By default, a file shared by another app asks before a copy is kept when MJ PDF cannot reopen it reliably.
-
-If the app crashes, you can choose to send a technical report to help diagnose it. The report contains a stack trace, app version, crash time, package name, Android version, phone model, logcat, and available memory. It does not include your PDF documents and is **NEVER** sent without your approval.
+Your data stay on your device. MJ PDF has no ads or tracking of any kind.
 
 Permissions:
 - **Internet**: open PDFs from links and send crash reports only if you approve
-- **All files access**: discover, open, rename, delete, and manage PDFs across device and removable storage
+- **All files access** (optional): discover, open, rename, delete, and manage PDFs across device and removable storage
+  - Without it, you can still open files, but the Library cannot find your PDFs
 - **Install shortcuts** (Android 7.1 and older only): Add to Home Screen
+
+If the app crashes, you can choose to send a technical report to help diagnose it. The report contains a stack trace, app version, crash time, package name, Android version, phone model, logcat, and available memory. It does not include your PDF documents and is **NEVER** sent without your approval.
 
 ## How to build
 ```sh
